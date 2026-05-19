@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anoushka — Frontend Developer & Creative Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ─── NAV ─────────────────────────────────────────── -->
+  <nav id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#" class="nav-logo">Anoushka<span>.</span></a>
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn-primary" style="padding:11px 24px;font-size:0.82rem;">Say Hello</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════════
+       1. HERO
+  ══════════════════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="blob hero-blob-1"></div>
+    <div class="blob hero-blob-2"></div>
+    <div class="container">
+      <div class="hero-grid">
+
+        <!-- Left: Text -->
+        <div class="hero-text">
+          <div class="hero-eyebrow reveal">✦ Available for projects &nbsp;<span>· Open to work</span></div>
+          <h1 class="hero-title reveal reveal-delay-1">
+            Design that<br><span class="italic">feels right</span><br>for your brand.
+          </h1>
+          <p class="hero-tagline reveal reveal-delay-2">
+            Hi, I'm Anoushka — a Frontend Developer &amp; Creative Designer crafting thoughtful digital experiences for
+            growing brands and small businesses.
+          </p>
+          <div class="hero-ctas reveal reveal-delay-3">
+            <a href="#work" class="btn-primary">View My Work ↓</a>
+            <a href="#contact" class="btn-secondary">Say Hello</a>
+          </div>
+          <div class="hero-stats reveal reveal-delay-4">
+            <div>
+              <div class="hero-stat-num">8+</div>
+              <div class="hero-stat-label">Projects Delivered</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">5</div>
+              <div class="hero-stat-label">Service Areas</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">100%</div>
+              <div class="hero-stat-label">Client Satisfaction</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Laptop Illustration -->
+        <div class="hero-illustration reveal reveal-delay-2">
+          <div class="hero-illustration-blob"></div>
+          <div class="laptop-wrap">
+            <svg class="laptop-svg" viewBox="0 0 480 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="60" y="30" width="360" height="232" rx="18" fill="url(#laptopBody)" />
+              <rect x="78" y="46" width="324" height="200" rx="8" fill="#F8F4EE" />
+              <rect x="78" y="46" width="324" height="28" rx="8" fill="#EFE4D6" />
+              <rect x="88" y="57" width="36" height="6" rx="3" fill="#2B2B2B" opacity="0.5" />
+              <rect x="302" y="57" width="28" height="6" rx="3" fill="#7A8B74" opacity="0.6" />
+              <rect x="336" y="57" width="28" height="6" rx="3" fill="#7A8B74" opacity="0.6" />
+              <rect x="370" y="54" width="20" height="12" rx="6" fill="#7A8B74" />
+              <rect x="96" y="94" width="110" height="12" rx="4" fill="#2B2B2B" opacity="0.85" />
+              <rect x="96" y="112" width="90" height="8" rx="4" fill="#C98B73" opacity="0.6" />
+              <rect x="96" y="126" width="130" height="6" rx="3" fill="#5E5E5E" opacity="0.4" />
+              <rect x="96" y="136" width="120" height="6" rx="3" fill="#5E5E5E" opacity="0.3" />
+              <rect x="96" y="152" width="60" height="18" rx="9" fill="#7A8B74" />
+              <ellipse cx="320" cy="150" rx="55" ry="50" fill="#EFE4D6" opacity="0.9" />
+              <ellipse cx="320" cy="150" rx="38" ry="34" fill="#C98B73" opacity="0.2" />
+              <rect x="300" y="132" width="40" height="28" rx="4" fill="#7A8B74" opacity="0.5" />
+              <rect x="304" y="135" width="32" height="20" rx="2" fill="#F8F4EE" opacity="0.7" />
+              <rect x="294" y="160" width="52" height="4" rx="2" fill="#6B5B52" opacity="0.3" />
+              <rect x="88" y="186" width="72" height="44" rx="8" fill="#EFE4D6" />
+              <rect x="168" y="186" width="72" height="44" rx="8" fill="#EFE4D6" />
+              <rect x="248" y="186" width="72" height="44" rx="8" fill="#EFE4D6" />
+              <rect x="328" y="186" width="62" height="44" rx="8" fill="#EFE4D6" />
+              <rect x="96" y="195" width="36" height="5" rx="2" fill="#7A8B74" opacity="0.6" />
+              <rect x="96" y="204" width="48" height="4" rx="2" fill="#5E5E5E" opacity="0.3" />
+              <rect x="96" y="210" width="40" height="4" rx="2" fill="#5E5E5E" opacity="0.2" />
+              <rect x="60" y="258" width="360" height="8" rx="2" fill="#6B5B52" opacity="0.5" />
+              <rect x="20" y="266" width="440" height="28" rx="6" fill="url(#laptopBase)" />
+              <rect x="188" y="272" width="104" height="14" rx="3" fill="#7a6a60" opacity="0.5" />
+              <rect x="36" y="270" width="8" height="5" rx="1" fill="#8a7a70" opacity="0.4" />
+              <rect x="48" y="270" width="8" height="5" rx="1" fill="#8a7a70" opacity="0.4" />
+              <rect x="60" y="270" width="8" height="5" rx="1" fill="#8a7a70" opacity="0.4" />
+              <rect x="72" y="270" width="8" height="5" rx="1" fill="#8a7a70" opacity="0.4" />
+              <rect x="36" y="279" width="130" height="5" rx="1" fill="#8a7a70" opacity="0.3" />
+              <circle cx="240" cy="49" r="3" fill="#3d2f22" opacity="0.5" />
+              <defs>
+                <linearGradient id="laptopBody" x1="60" y1="30" x2="420" y2="262" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#5c4a3a" />
+                  <stop offset="100%" stop-color="#3d2f22" />
+                </linearGradient>
+                <linearGradient id="laptopBase" x1="20" y1="266" x2="460" y2="294" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#8a7a70" />
+                  <stop offset="100%" stop-color="#6B5B52" />
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="laptop-shadow"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       2. SERVICES
+  ══════════════════════════════════════════════════════ -->
+  <section id="services">
+    <div class="blob services-blob"></div>
+    <div class="container">
+      <div class="services-header">
+        <div class="section-label reveal">How I Can Help</div>
+        <h2 class="reveal reveal-delay-1">What I bring<br><em style="font-style:italic;color:var(--terra)">to your
+            brand.</em></h2>
+        <p class="reveal reveal-delay-2">From websites to print — everything your growing business needs to look and
+          feel its best.</p>
+      </div>
+
+      <!-- Row 1: 2 cards -->
+      <div class="services-grid">
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <path d="M8 21h8M12 17v4" />
+            </svg>
+          </div>
+          <h3>Website Design</h3>
+          <p>Clean, responsive websites designed to help businesses establish their online presence and connect with
+            their audience.</p>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+              <polyline points="10 9 9 9 8 9" />
+            </svg>
+          </div>
+          <h3>Brochures &amp; Flyers</h3>
+          <p>Thoughtfully designed brochures and flyers to communicate your business clearly and leave a lasting
+            impression.</p>
+        </div>
+      </div>
+
+      <!-- Row 2: 3 cards -->
+      <div class="services-row-2">
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 8v4l3 3" />
+            </svg>
+          </div>
+          <h3>Branding &amp; Visiting Cards</h3>
+          <p>Simple, cohesive branding materials that help your business look polished and professional from day one.
+          </p>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1" />
+              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" />
+              <line x1="6" y1="1" x2="6" y2="4" />
+              <line x1="10" y1="1" x2="10" y2="4" />
+              <line x1="14" y1="1" x2="14" y2="4" />
+            </svg>
+          </div>
+          <h3>Menu Design</h3>
+          <p>Creative, easy-to-read menus designed for cafes and food businesses that make ordering a delight.</p>
+        </div>
+        <div class="service-card reveal reveal-delay-3">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </div>
+          <h3>Social Media Templates</h3>
+          <p>Simple, clean social media templates to maintain a consistent and professional online presence
+            effortlessly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       3. SELECTED WORK
+  ══════════════════════════════════════════════════════ -->
+  <section id="work">
+    <div class="container">
+      <div class="work-header">
+        <div class="section-label reveal">Selected Work</div>
+        <h2 class="reveal reveal-delay-1">A few things<br><em style="font-style:italic;color:var(--terra)">I've
+            made.</em></h2>
+        <p class="reveal reveal-delay-2">A few projects that reflect my approach to design and development — thoughtful,
+          warm, and always purposeful.</p>
+      </div>
+
+      <!-- Project 1 -->
+      <div class="project reveal">
+        <a href="https://anoushkapanda.github.io/Twilight-Timbers/" target="_blank" class="project-image-wrap">
+          <!-- <div class="project-image-wrap"> -->
+          <div class="project-mockup mockup-1">
+            <div class="browser-bar">
+              <div class="browser-dot"></div>
+              <div class="browser-dot"></div>
+              <div class="browser-dot"></div>
+            </div>
+            <div class="mockup-content">
+              <div class="m-nav">
+                <span>Menu</span><span>About</span><span>Reserve</span><span>Contact</span>
+              </div>
+              <div class="m-hero-img"></div>
+              <div class="m-logo">Timber Twilight</div>
+              <div class="m-tagline">Fine dining · Since 2019</div>
+              <div class="m-btn">Book a Table</div>
+            </div>
+          </div>
+          <!-- </div> -->
+        </a>
+        <div class="project-content">
+          <div class="project-number">01</div>
+          <h3>Restaurant Website</h3>
+          <p>A visually immersive website for a forest-inspired restaurant, crafted to capture the calm, earthy
+            atmosphere of the space. From the organic visual style to the seamless reservation flow, every section was
+            designed to enhance the dining experience online.</p>
+          <div class="project-tags">
+            <span class="tag">HTML &amp; CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Responsive</span>
+          </div>
+          <a href="#" class="project-link">View Case Study →</a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project reverse reveal">
+        <a href="assets/AP_LIVING_SOFA_CATALOG.pdf" target="_blank" class="project-image-wrap">
+          <div class="project-mockup mockup-2">
+            <div class="mockup-content">
+              <div class="brochure-panel left">
+                <div class="bp-img">🌿</div>
+                <div class="bp-title">Verdant Studio</div>
+                <div class="bp-line"></div>
+                <div class="bp-text">Thoughtful interiors for modern living. We bring nature indoors.</div>
+              </div>
+              <div class="brochure-panel right">
+                <div class="bp-title">Our Services</div>
+                <div class="bp-line"></div>
+                <div class="bp-text">Interior Consultation<br />Space Planning<br />Material Sourcing<br />Styling &amp;
+                  Installation</div>
+                <div class="bp-img" style="margin-top:8px">📐</div>
+              </div>
+            </div>
+          </div>
+        </a>
+        <div class="project-content">
+          <div class="project-number">02</div>
+          <h3>Furniture Brochure</h3>
+          <p>A minimal and elegant brochure concept created for a modern furniture brand. Designed with a strong focus
+            on visual hierarchy, clean layouts, and product-focused storytelling to highlight the collection
+            effectively.</p>
+          <div class="project-tags">
+            <span class="tag">Print Design</span>
+            <span class="tag">Canva</span>
+            <span class="tag">Editorial Layout</span>
+            <span class="tag">Typography</span>
+          </div>
+          <a href="#" class="project-link">View Case Study →</a>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project reveal">
+        <a href="assets/menu_card.pdf" target="_blank" class="project-image-wrap">
+          <div class="project-mockup mockup-3">
+            <div class="browser-bar" style="background:rgba(107,91,82,0.06)">
+              <div class="browser-dot"></div>
+              <div class="browser-dot"></div>
+              <div class="browser-dot"></div>
+            </div>
+            <div class="mockup-content" style="top:36px;padding:16px 24px 20px">
+              <div class="menu-title">Brew &amp; Bloom</div>
+              <div class="menu-sub">Café Menu</div>
+              <div class="menu-divider"></div>
+              <div class="menu-item">
+                <div>
+                  <div class="menu-item-name">Flat White</div>
+                  <div class="menu-item-desc">Double espresso, silky milk</div>
+                </div>
+                <div class="menu-item-price">₹180</div>
+              </div>
+              <div class="menu-item">
+                <div>
+                  <div class="menu-item-name">Matcha Latte</div>
+                  <div class="menu-item-desc">Ceremonial grade, oat milk</div>
+                </div>
+                <div class="menu-item-price">₹220</div>
+              </div>
+              <div class="menu-item">
+                <div>
+                  <div class="menu-item-name">Avocado Toast</div>
+                  <div class="menu-item-desc">Sourdough, feta, chilli flakes</div>
+                </div>
+                <div class="menu-item-price">₹320</div>
+              </div>
+              <div class="menu-item">
+                <div>
+                  <div class="menu-item-name">Cold Brew</div>
+                  <div class="menu-item-desc">12-hour steep, served chilled</div>
+                </div>
+                <div class="menu-item-price">₹240</div>
+              </div>
+            </div>
+          </div>
+        </a>
+        <div class="project-content">
+          <div class="project-number">03</div>
+          <h3>Café Menu Design</h3>
+          <p>A modern café menu designed with a balance of readability and visual warmth. The project emphasizes clean
+            typography, structured layouts, and an inviting aesthetic suited for both print and digital use.</p>
+          <div class="project-tags">
+            <span class="tag">Menu Design</span>
+            <span class="tag">Print &amp; Digital</span>
+            <span class="tag">Canva</span>
+            <span class="tag">Layout Design</span>
+          </div>
+          <a href="#" class="project-link">View Case Study →</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="more-work reveal">
+      <div class="more-work-line"></div>
+    
+      <p class="more-work-text">
+        Beyond these featured projects, I’ve also designed social media
+        templates, marketing creatives, branding assets, visual content,
+        and other digital experiences for growing businesses.
+      </p>
+    
+      <div class="more-work-tags">
+        <span>Social Media Design</span>
+        <span>Branding Assets</span>
+        <span>Marketing Creatives</span>
+        <span>Visual Content</span>
+        <span>UI Explorations</span>
+      </div>
+    
+      <a href="#contact" class="more-work-link">
+        Interested in seeing more work? Let’s connect →
+      </a>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       4. ABOUT
+  ══════════════════════════════════════════════════════ -->
+  <section id="about">
+    <div class="blob about-blob"></div>
+    <div class="container">
+      <div class="about-inner">
+
+        <!-- Visual card -->
+        <div class="about-visual reveal">
+          <div class="about-card">
+            <div class="about-card-accent"></div>
+            <span class="about-card-quote">"</span>
+            <p class="about-card-text">Good design isn't just about how something looks — it's about how it makes people
+              feel when they experience it.</p>
+            <div class="about-card-sig">— Anoushka</div>
+          </div>
+          <div class="about-badge">
+            <strong>2+</strong>
+            Years of<br>Creative Work
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="about-content">
+          <div class="section-label reveal">A Little About Me</div>
+          <h2 class="reveal reveal-delay-1">Creativity meets<br><em>intention.</em></h2>
+          <p class="reveal reveal-delay-2">I'm Anoushka — a frontend developer and creative designer who genuinely loves
+            the intersection of beautiful visuals and functional experiences. For me, design has always been a way to
+            tell a story.</p>
+          <p class="reveal reveal-delay-3">I started this journey because I wanted to help small businesses — the café
+            owner who pours their heart into every cup, the boutique that carefully curates every shelf — look as good
+            as they feel. Big brands have big teams. Small businesses deserve great design too.</p>
+          <p class="reveal reveal-delay-4">I approach every project with curiosity and care, taking time to understand
+            your brand before putting anything on screen. The result is work that feels right, not just looks good.</p>
+          <div class="about-skills reveal reveal-delay-5">
+            <span class="skill-pill">HTML &amp; CSS</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">Figma</span>
+            <span class="skill-pill">Adobe Suite</span>
+            <span class="skill-pill">Print Design</span>
+            <span class="skill-pill">Branding</span>
+            <span class="skill-pill">UI Design</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       5. WORKING TOGETHER
+  ══════════════════════════════════════════════════════ -->
+  <section id="values">
+    <div class="container">
+      <div class="values-header">
+        <div class="section-label reveal">Working Together</div>
+        <h2 class="reveal reveal-delay-1">Why clients enjoy<br><em style="font-style:italic;color:var(--terra)">working
+            with me.</em></h2>
+        <p class="reveal reveal-delay-2">Here's what you can expect when we collaborate — a calm, thoughtful, and
+          rewarding process from start to finish.</p>
+      </div>
+      <div class="values-grid">
+
+        <div class="value-item reveal reveal-delay-1">
+          <div class="value-num">01</div>
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20h9" />
+              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+            </svg>
+          </div>
+          <h3>Thoughtful Design</h3>
+          <p>Every design choice is intentional and aligned with your brand identity — nothing generic, nothing
+            arbitrary. Your brand deserves better than a template.</p>
+        </div>
+
+        <div class="value-item reveal reveal-delay-2">
+          <div class="value-num">02</div>
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <h3>Collaborative Process</h3>
+          <p>Easy communication, approachable workflow, and regular check-ins. You're never left wondering what's
+            happening — it's a partnership, not a handoff.</p>
+        </div>
+
+        <div class="value-item reveal reveal-delay-3">
+          <div class="value-num">03</div>
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <h3>Functional &amp; Creative</h3>
+          <p>Beautiful design that actually works. I balance aesthetics with usability so your brand not only looks
+            stunning but performs effectively in the real world.</p>
+        </div>
+
+        <div class="value-item reveal reveal-delay-4">
+          <div class="value-num">04</div>
+          <div class="value-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
+          </div>
+          <h3>Built for Small Businesses</h3>
+          <p>I understand growing brands — the budgets, the hustle, and the ambition. I design with your stage of growth
+            in mind, not against it.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       6. CONTACT
+  ══════════════════════════════════════════════════════ -->
+  <section id="contact">
+    <div class="blob contact-blob"></div>
+    <div class="container">
+      <div class="contact-inner">
+        <div class="section-label reveal" style="justify-content:center">Let's Work Together</div>
+        <h2 class="reveal reveal-delay-1">Have a project<br><em style="font-style:italic;color:var(--terra)">in
+            mind?</em></h2>
+        <p class="reveal reveal-delay-2">Looking for design support for your business? Whether it's a new website, a
+          brochure, or a brand refresh — I'd love to hear from you.</p>
+        <div class="contact-cta reveal reveal-delay-3">
+          <a href="mailto:anoushkarpanda@gmail.com" class="btn-primary" style="font-size:1rem;padding:16px 40px;">Say Hello
+            ✦</a>
+        </div>
+        <div class="contact-links reveal reveal-delay-4">
+          <a href="mailto:anoushkarpanda@gmail.com" class="contact-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            anoushkarpanda@gmail.com
+          </a>
+          <a href="https://wa.me/918197453748" class="contact-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+            WhatsApp Me
+          </a>
+        </div>
+        <div class="contact-coffee reveal reveal-delay-5">☕</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─────────────────────────────────────── -->
+  <footer>
+    <div class="container">
+      <p>Designed &amp; built with <span>♥</span> by Anoushka &nbsp;·&nbsp; 2026</p>
+    </div>
+  </footer>
+
+  <!-- ─── JAVASCRIPT ─────────────────────────────────── -->
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // Scroll reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => observer.observe(el));
+
+    // Immediately reveal hero on load
+    document.querySelectorAll('#hero .reveal').forEach((el, i) => {
+      setTimeout(() => el.classList.add('visible'), i * 120);
+    });
+
+    // Active nav link on scroll
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        if (window.scrollY >= section.offsetTop - 100) current = section.getAttribute('id');
+      });
+      navLinks.forEach(link => {
+        link.style.color = link.getAttribute('href') === `#${current}` ? 'var(--olive)' : '';
+      });
+    });
+  </script>
+</body>
+
+</html>
